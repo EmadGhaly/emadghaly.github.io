@@ -7,7 +7,7 @@
 Un entrenador de voz sin manos para cualquier coche y cualquier conductor: **manual o automático**, **principiante o con experiencia**. Límites de velocidad, consejos de marcha para coches manuales, avisos de badenes, colegios, curvas y clima, puntuación y mapa de errores en cada viaje, y recordatorios de combustible y mantenimiento.
 
 - [Consejos de conducción](../tips.md#español)
-- [Política de privacidad (inglés / árabe)](../privacy-policy.md)
+- [Política de privacidad](../privacy-policy.md#español)
 - Contacto: mobile.development.eny@gmail.com
 
 ## Cómo funciona

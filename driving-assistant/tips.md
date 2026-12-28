@@ -1,4 +1,4 @@
-# Driving tips — نصائح القيادة
+# Driving tips
 
 Free safe-driving tips from the Driving Assistant app. [Get the app](https://play.google.com/store/apps/details?id=com.csga.driving_assistant&referrer=utm_source%3Dwebsite%26utm_medium%3Dsite)
 

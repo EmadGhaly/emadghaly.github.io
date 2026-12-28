@@ -7,7 +7,7 @@
 Ein freihändiger Sprach-Coach für jedes Auto und jeden Fahrer: **Schaltwagen oder Automatik**, **Fahranfänger oder erfahren**. Tempolimits, Schalthinweise für Schaltwagen, Warnungen vor Schwellen, Schulen, Kurven und Wetter, eine Bewertung und Fehlerkarte für jede Fahrt sowie Kraftstoff- und Wartungserinnerungen.
 
 - [Fahrtipps](../tips.md#deutsch)
-- [Datenschutzerklärung (Englisch / Arabisch)](../privacy-policy.md)
+- [Datenschutzerklärung](../privacy-policy.md#deutsch)
 - Kontakt: mobile.development.eny@gmail.com
 
 ## So funktioniert es

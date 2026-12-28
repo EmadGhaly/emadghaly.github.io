@@ -7,7 +7,7 @@
 Un coach vocal mains libres pour toutes les voitures et tous les conducteurs : **boîte manuelle ou automatique**, **débutant ou expérimenté**. Limitations de vitesse, conseils de passage de vitesse en boîte manuelle, alertes ralentisseurs, écoles, virages et météo, une note et une carte des erreurs à chaque trajet, et des rappels de carburant et d'entretien.
 
 - [Conseils de conduite](../tips.md#français)
-- [Politique de confidentialité (anglais / arabe)](../privacy-policy.md)
+- [Politique de confidentialité](../privacy-policy.md#français)
 - Contact: mobile.development.eny@gmail.com
 
 ## Comment ça marche

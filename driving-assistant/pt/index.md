@@ -7,7 +7,7 @@
 Um instrutor de voz sem toque para todo carro e todo motorista: **manual ou automático**, **iniciante ou experiente**. Limites de velocidade, dicas de marcha para carros manuais, avisos de lombadas, escolas, curvas e clima, pontuação e mapa de erros em cada viagem, e lembretes de combustível e manutenção.
 
 - [Dicas de direção](../tips.md#português)
-- [Política de privacidade (inglês / árabe)](../privacy-policy.md)
+- [Política de privacidade](../privacy-policy.md#português)
 - Contato: mobile.development.eny@gmail.com
 
 ## Como funciona

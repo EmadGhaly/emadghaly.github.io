@@ -1,13 +1,13 @@
-# مساعد القيادة — Driving Assistant
+# Driving Assistant
 
-[حمّله من Google Play / Get it on Google Play](https://play.google.com/store/apps/details?id=com.csga.driving_assistant&referrer=utm_source%3Dwebsite%26utm_medium%3Dsite)
+[Get it on Google Play](https://play.google.com/store/apps/details?id=com.csga.driving_assistant&referrer=utm_source%3Dwebsite%26utm_medium%3Dsite)
 
 **English** · [العربية](#العربية) · [Español](es/) · [Português](pt/) · [Deutsch](de/) · [Français](fr/) · [日本語](ja/) · [한국어](ko/)
 
 A hands-free voice coach for every car and every driver: **manual or automatic**, **learner or experienced**. Speed limits, gear shift advice for manual cars, warnings for speed bumps, schools, curves and weather, a score and mistakes map for every trip, and fuel and maintenance reminders. In 8 languages, in km/h or mph.
 
 - [Driving tips](tips.md)
-- [Privacy policy](privacy-policy.md)
+- [Privacy policy (8 languages)](privacy-policy.md)
 - Contact: mobile.development.eny@gmail.com
 
 ## How it works
@@ -25,10 +25,15 @@ A hands-free voice coach for every car and every driver: **manual or automatic**
 ---
 
 ## العربية
+
+# مساعد القيادة
+
+[حمّله من Google Play](https://play.google.com/store/apps/details?id=com.csga.driving_assistant&referrer=utm_source%3Dwebsite%26utm_medium%3Dsite)
+
 مدرب صوتي بدون لمس لكل سيارة ولكل سائق: **مانيوال أو أوتوماتيك**، **مبتدئ أو محترف**. حدود السرعة، ونصائح تغيير الغيار للسيارات المانيوال، وتنبيه المطبات والمدارس والمنحنيات والطقس، وتقييم وخريطة أخطاء لكل رحلة، وتذكير الوقود والصيانة. بـ 8 لغات، بالكيلومتر أو الميل.
 
 - [نصائح القيادة](tips.md#العربية)
-- [سياسة الخصوصية](privacy-policy.md)
+- [سياسة الخصوصية](privacy-policy.md#العربية)
 - للتواصل: mobile.development.eny@gmail.com
 
 ### طريقة الاستخدام
