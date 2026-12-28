@@ -1,7 +1,7 @@
 # سياسة الخصوصية — مساعد القيادة
 # Privacy Policy — Driving Assistant
 
-**آخر تحديث / Last updated:** 2026-12-26
+**آخر تحديث / Last updated:** 2026-12-28
 
 ---
 
@@ -16,7 +16,9 @@
 - **خريطة الأخطاء:** عند فتحها تُحمَّل صور الخريطة من خوادم OpenStreetMap (‏tile.openstreetmap.org)، التي تعرف بذلك المنطقة المعروضة.
 - **البلوتوث (اختياري):** فقط إذا فعّلت ميزة OBD2، للبحث عن جهاز OBD2 والاتصال به وقراءة سرعة المحرك وسرعة السيارة. لا تُستخدم أجهزة البلوتوث لتحديد موقعك.
 - **البيانات المحفوظة على هاتفك فقط:** سجل الرحلات (تاريخ ووقت ومكان البداية والنهاية والمدة والمسافة وأقصى سرعة والتقييم والمسار وأماكن الأخطاء ونوع الرحلة، ويمكنك مسحه من شاشة سجل الرحلات)، وبيانات «سيارتي» (العداد والوقود والاستهلاك والسعر، وسجل التفويلات والصيانة ومواعيدها)، وموقع تقريبي (~1 كم) لآخر رحلة لحساب وقت الغروب، والإعدادات، وتصحيحاتك لحدود السرعة، وذاكرة الطرق التي تم البحث عنها، وخرائط الدول المثبتة، وتاريخ موافقتك على إخلاء المسؤولية. تُحذف عند حذف التطبيق.
-- **أسماء أماكن بداية ونهاية الرحلة:** تُعرض بخدمة تحديد العناوين المدمجة في أندرويد (عادةً من Google)، التي تستقبل إحداثيات هاتين النقطتين فقط لتحويلها إلى اسم شارع ومنطقة.
+- **أسماء أماكن بداية ونهاية الرحلة، والدولة:** تُعرض بخدمة تحديد العناوين المدمجة في أندرويد (عادةً من Google)، التي تستقبل إحداثيات هاتين النقطتين فقط لتحويلها إلى اسم شارع ومنطقة. وبالطريقة نفسها، عند بدء الرحلة (مرة كل 30 دقيقة على الأكثر) يُعرف رمز الدولة من موقعك لاختيار وحدات القياس وحدود السرعة الافتراضية للدولة، ويُحفظ رمز الدولة فقط على هاتفك.
+- **الإشعارات:** تذكيرات الصيانة والتقرير الأسبوعي تُجدوَل وتُعرض على هاتفك فقط، ولا تحتوي على إعلانات، ويمكنك إيقافها من الإعدادات.
+- **التقييم والمشاركة:** قد يعرض التطبيق أحياناً نافذة تقييم Google Play الرسمية، التي تديرها Google. وروابط التطبيق التي تشاركها تحتوي فقط على مصدر المشاركة (مثل «بطاقة رحلة») دون أي معلومات عنك.
 - **النطق:** يستخدم محرك تحويل النص إلى كلام المثبت على هاتفك.
 - **حساس الحركة وحالة الشحن:** أثناء تشغيل المساعد فقط، لمعرفة إن كنت أمسكت الهاتف أو انقطع شاحن السيارة، لتذكيرك بألا تنسى هاتفك. تُعالَج على الهاتف ولا تُحفظ ولا تُرسَل.
 - **المشاركة والتصدير:** صور ملخص الرحلة أو التقرير وملف CSV لا تُرسل إلا عندما تختار أنت المشاركة، وإلى التطبيق الذي تختاره.
@@ -50,7 +52,9 @@
 - **Mistakes map:** when opened, map images are loaded from the OpenStreetMap tile servers (tile.openstreetmap.org), which thereby learn the area shown.
 - **Bluetooth (optional):** only if you turn on OBD2, to find and connect to an OBD2 adapter and read engine RPM and vehicle speed. Bluetooth devices are not used to determine your location.
 - **Data stored only on your phone:** the trip history (start and end date, time and place, duration, distance, top speed, scores, route, mistake locations and trip type; you can clear it from the trip history screen), "My car" data (odometer, fuel, economy and price, and the fill-up and maintenance log and intervals), an approximate (~1 km) position of the last trip for sunset times, settings, your speed limit corrections, the cache of looked-up roads, installed offline maps, and the date you accepted the disclaimer. Deleted when you uninstall the app.
-- **Trip start and end place names:** shown using Android's built-in geocoder (usually provided by Google), which receives only the coordinates of these two points to turn them into a street and area name.
+- **Trip start and end place names, and the country:** shown using Android's built-in geocoder (usually provided by Google), which receives only the coordinates of these two points to turn them into a street and area name. In the same way, when a trip starts (at most every 30 minutes) the country code is found from your position to choose the units and the country's default speed limits; only the country code is kept, on your phone.
+- **Notifications:** maintenance reminders and the weekly report are scheduled and shown on your phone only, contain no ads, and can be turned off in the settings.
+- **Ratings and sharing:** the app may occasionally show Google Play's official rating card, which Google runs. App links you share contain only where they were shared from (such as "trip card"), nothing about you.
 - **Voice:** uses the text-to-speech engine installed on your phone.
 - **Motion sensor and charging state:** only while the assistant runs, to know whether you picked the phone up or the car charger stopped, so it can remind you not to leave the phone behind. Processed on the phone; never stored or sent.
 - **Sharing and export:** trip or report images and the CSV file are sent only when you choose to share them, to the app you choose.
