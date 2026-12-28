@@ -1,7 +1,7 @@
 # سياسة الخصوصية — مساعد القيادة
 # Privacy Policy — Driving Assistant
 
-**آخر تحديث / Last updated:** 2026-12-28
+**آخر تحديث / Last updated:** 2026-12-29
 
 ---
 
@@ -11,7 +11,7 @@
 
 ### البيانات التي يستخدمها التطبيق
 - **الموقع الدقيق (GPS)، بما في ذلك أثناء إغلاق الشاشة:** لحساب سرعتك ومعرفة الطريق الذي تسير عليه وحد السرعة الخاص به، فقط أثناء تشغيلك للمساعد. يُعالَج الموقع على هاتفك ولا يُرسَل إلى المطوّر. يُحفظ مسار كل رحلة (نقطة كل 30 متراً تقريباً) وأماكن الفرملة أو التسارع القوي وتجاوز السرعة **على هاتفك فقط** لعرض «خريطة الأخطاء»، ويُحذف عند مسح سجل الرحلات. إذا فعّلت «التشغيل التلقائي» يقرأ التطبيق سرعتك أيضاً والتطبيق مفتوح على الشاشة الرئيسية (حتى 15 دقيقة) ليعرف متى بدأت القيادة.
-- **مناطق الطرق:** عندما لا تتوفر بيانات الطريق على الهاتف، يرسل التطبيق إلى خوادم Overpass API العامة لخريطة OpenStreetMap طلباً بحدود منطقة صغيرة حول موقعك (حوالي 220 متراً للطرق وحدود السرعة، وحوالي 1 كم للمطبات والمدارس). لا يُرسَل أي معرّف لك أو لهاتفك سوى ما يلزم تقنياً لأي اتصال بالإنترنت (مثل عنوان IP). يمكنك تجنب ذلك بتثبيت خريطة الدولة للعمل بدون إنترنت.
+- **مناطق الطرق:** عندما لا تتوفر بيانات الطريق على الهاتف، يرسل التطبيق إلى خوادم Overpass API العامة لخريطة OpenStreetMap طلباً بحدود منطقة صغيرة حول موقعك (حوالي 220 متراً للطرق وحدود السرعة، وحوالي 1 كم للمطبات والمدارس ومعالم الطريق — إشارات المرور والمزلقانات والميادين والأنفاق والكباري والمخارج — والخدمات مثل محطات الوقود ومراكز الصيانة). لا يُرسَل أي معرّف لك أو لهاتفك سوى ما يلزم تقنياً لأي اتصال بالإنترنت (مثل عنوان IP). تُحفظ النتائج على الهاتف 30 يوماً. خريطة الدولة المثبّتة تغني عن طلبات الطرق والمطبات والمدارس، أما معالم الطريق والخدمات فتُطلب بالطريقة نفسها عند توفر الإنترنت.
 - **الطقس (اختياري، مفعّل افتراضياً):** أثناء الرحلة، كل 30 دقيقة، يرسل التطبيق موقعك مقرّباً لنحو 1 كم إلى هيئة الأرصاد النرويجية (MET Norway، ‏api.met.no) لمعرفة توقعات الساعة القادمة. يمكنك إيقافه من الإعدادات.
 - **خريطة الأخطاء:** عند فتحها تُحمَّل صور الخريطة من خوادم OpenStreetMap (‏tile.openstreetmap.org)، التي تعرف بذلك المنطقة المعروضة.
 - **البلوتوث (اختياري):** فقط إذا فعّلت ميزة OBD2، للبحث عن جهاز OBD2 والاتصال به وقراءة سرعة المحرك وسرعة السيارة. لا تُستخدم أجهزة البلوتوث لتحديد موقعك.
@@ -47,7 +47,7 @@
 
 ### Data the app uses
 - **Precise location (GPS), including while the screen is off:** to compute your speed and find the road you are on and its speed limit, only while you run the assistant. Location is processed on your phone and is not sent to the developer. Each trip's route (a point about every 30 m) and where you braked or accelerated hard or went over the limit are stored **only on your phone** for the "mistakes map", and deleted when you clear the trip history. If you turn on "automatic start", the app also reads your speed while it is open on the home screen (up to 15 minutes) to know when driving starts.
-- **Road areas:** when road data is not available on the phone, the app sends the public OpenStreetMap Overpass API servers a request for a small area around your position (about 220 m for roads and speed limits, about 1 km for speed bumps and schools). No identifier of you or your phone is sent beyond what any internet connection technically requires (such as the IP address). You can avoid this by installing your country's offline map.
+- **Road areas:** when road data is not available on the phone, the app sends the public OpenStreetMap Overpass API servers a request for a small area around your position (about 220 m for roads and speed limits; about 1 km for speed bumps, schools, road features — traffic lights, level crossings, roundabouts, tunnels, bridges, exits — and services such as fuel stations and repair shops). No identifier of you or your phone is sent beyond what any internet connection technically requires (such as the IP address). Results are kept on the phone for 30 days. An installed country map replaces the requests for roads, bumps and schools; road features and services are requested the same way when the internet is available.
 - **Weather (optional, on by default):** during a trip, every 30 minutes, the app sends your position rounded to about 1 km to the Norwegian Meteorological Institute (MET Norway, api.met.no) for the next hour's forecast. You can turn it off in the settings.
 - **Mistakes map:** when opened, map images are loaded from the OpenStreetMap tile servers (tile.openstreetmap.org), which thereby learn the area shown.
 - **Bluetooth (optional):** only if you turn on OBD2, to find and connect to an OBD2 adapter and read engine RPM and vehicle speed. Bluetooth devices are not used to determine your location.
