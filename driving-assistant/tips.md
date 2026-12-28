@@ -1,4 +1,4 @@
-# Driving tips — نصائح القيادة — Consejos — Dicas
+# Driving tips — نصائح القيادة
 
 Free safe-driving tips from the Driving Assistant app. [Get the app](https://play.google.com/store/apps/details?id=com.csga.driving_assistant&referrer=utm_source%3Dwebsite%26utm_medium%3Dsite)
 
@@ -93,3 +93,95 @@ Free safe-driving tips from the Driving Assistant app. [Get the app](https://pla
 18. Antes de uma viagem longa, verifique óleo, água, pneus e luzes.
 19. Dê bastante espaço a ciclistas e motos ao ultrapassá-los.
 20. Planeje a rota antes de sair, para não precisar do celular no caminho.
+
+## Deutsch
+
+1. Halte mindestens 2 Sekunden Abstand: Wähle ein Schild und zähle, bis erst der Vordermann und dann du es passierst.
+2. Verdopple den Abstand bei Regen oder Nebel und verdreifache ihn nachts auf unbeleuchteten Straßen.
+3. Stelle Sitz und Spiegel vor dem Losfahren ein, nie während der Fahrt.
+4. Im Kreisverkehr haben die Autos darin Vorfahrt, außer Schilder regeln es anders.
+5. Prüfe vor jedem Spurwechsel Spiegel und toten Winkel und blinke frühzeitig.
+6. Schau weit voraus, nicht nur auf das Auto vor dir: Du bremst weniger und früher.
+7. Geh früh vom Gas, wenn du eine rote Ampel siehst: Das spart Kraftstoff und Bremsen.
+8. Prüfe einmal im Monat den Reifendruck, bei kalten Reifen.
+9. Müde? Halte an und ruh dich aus. Ein kurzer Schlaf und ein Kaffee sind sicherer als weiterzufahren.
+10. Fahr langsam bei Schulen, Märkten und Bushaltestellen: Menschen können plötzlich auf die Straße treten.
+11. Beim Schleudern dorthin schauen und lenken, wo du hinwillst, und nicht voll auf die Bremse treten.
+12. Schalte in der Dämmerung das Abblendlicht ein: Gesehen werden ist so wichtig wie sehen.
+13. Benutze nie das Handy während der Fahrt. Wenn nötig, halte vorher an einem sicheren Ort.
+14. Halte beide Hände am Lenkrad, etwa auf „Viertel vor drei“.
+15. Beim Anfahren am Berg die Handbremse nutzen, damit das Auto nicht zurückrollt.
+16. Schalte früh hoch, bei mittlerer Drehzahl: Ruhiges Fahren braucht weniger Kraftstoff.
+17. Entferne unnötiges Gewicht aus dem Kofferraum und Dachträger: Sie erhöhen den Verbrauch.
+18. Prüfe vor einer langen Fahrt Öl, Wasser, Reifen und Licht.
+19. Lass Radfahrern und Motorrädern beim Überholen viel Platz.
+20. Plane die Route vor der Abfahrt, damit du unterwegs kein Handy brauchst.
+
+## Français
+
+1. Gardez au moins 2 secondes avec la voiture de devant : choisissez un repère et comptez entre son passage et le vôtre.
+2. Doublez la distance sous la pluie ou dans le brouillard, et triplez-la la nuit sur les routes non éclairées.
+3. Réglez siège et rétroviseurs avant de partir, jamais en roulant.
+4. Au rond-point, cédez le passage aux voitures déjà engagées, sauf indication contraire des panneaux.
+5. Vérifiez rétroviseurs et angle mort avant chaque changement de voie, et clignotez tôt.
+6. Regardez loin devant, pas seulement la voiture qui vous précède : vous freinerez moins et plus tôt.
+7. Levez le pied tôt quand vous voyez un feu rouge : vous économisez carburant et freins.
+8. Vérifiez la pression des pneus une fois par mois, pneus froids.
+9. Fatigué ? Arrêtez-vous et reposez-vous. Une courte sieste et un café sont plus sûrs que de continuer.
+10. Ralentissez près des écoles, des marchés et des arrêts de bus : des piétons peuvent surgir.
+11. En cas de dérapage, regardez et dirigez-vous là où vous voulez aller, et n'écrasez pas le frein.
+12. Allumez les feux de croisement au crépuscule : être vu compte autant que voir.
+13. N'utilisez jamais le téléphone en conduisant. Si besoin, arrêtez-vous d'abord dans un endroit sûr.
+14. Gardez les deux mains sur le volant, à environ « 9 h 15 ».
+15. Pour un démarrage en côte, utilisez le frein à main pour que la voiture ne recule pas.
+16. Passez les rapports tôt, à régime modéré : une conduite souple consomme moins.
+17. Retirez le poids inutile du coffre et des barres de toit : ils augmentent la consommation.
+18. Avant un long trajet, vérifiez l'huile, l'eau, les pneus et les feux.
+19. Laissez beaucoup de place aux cyclistes et aux motos quand vous les dépassez.
+20. Préparez votre itinéraire avant de partir, pour ne pas avoir besoin du téléphone en route.
+
+## 日本語
+
+1. 前のクルマとは2秒以上の間隔を：目印を決め、前のクルマが通過してから自分が通過するまで数えましょう。
+2. 雨や霧のときは車間距離を2倍に、照明のない夜道では3倍にしましょう。
+3. シートとミラーは走り出す前に調整し、運転中には調整しないこと。
+4. ロータリー（環状交差点）では、標識に別の指示がない限り、中を走るクルマを優先しましょう。
+5. 車線変更の前は毎回ミラーと死角を確認し、早めに合図を出しましょう。
+6. 前のクルマだけでなく遠くを見ましょう。ブレーキが少なく、早めになります。
+7. 前方に赤信号が見えたら早めにアクセルを戻しましょう。燃料とブレーキの節約になります。
+8. タイヤの空気圧は月に一度、タイヤが冷えているときに点検しましょう。
+9. 疲れたら止まって休みましょう。短い仮眠とコーヒーは、無理に走り続けるより安全です。
+10. 学校、市場、バス停の近くでは減速を。人が急に出てくることがあります。
+11. スリップしたら行きたい方向を見てハンドルを向け、ブレーキを強く踏みこまないこと。
+12. 夕暮れにはライトを点けましょう。見られることは見ることと同じくらい大切です。
+13. 運転中は決してスマホを使わないこと。必要なら安全な場所に止まってから。
+14. 両手でハンドルを握りましょう。位置はおよそ「9時15分」。
+15. 坂道発進ではサイドブレーキを使い、クルマが後ろに下がらないようにしましょう。
+16. 中くらいの回転数で早めにシフトアップ。スムーズな運転は燃料が少なくて済みます。
+17. トランクやルーフキャリアの余分な荷物は降ろしましょう。燃費が悪くなります。
+18. 長距離の前には、オイル、水、タイヤ、ライトを点検しましょう。
+19. 自転車やバイクを追い越すときは十分な間隔をあけましょう。
+20. 出発前にルートを決めておけば、途中でスマホを見る必要がありません。
+
+## 한국어
+
+1. 앞차와 최소 2초 간격을 유지하세요. 표지판 하나를 정해 앞차가 지나간 뒤 내가 지나갈 때까지 세어 보세요.
+2. 비나 안개가 있으면 거리를 두 배로, 조명이 없는 밤길에서는 세 배로 늘리세요.
+3. 좌석과 거울은 출발 전에 맞추고, 운전 중에는 조정하지 마세요.
+4. 회전교차로에서는 표지판에 다른 안내가 없으면 이미 진입한 차에 양보하세요.
+5. 차로를 바꾸기 전에는 매번 거울과 사각지대를 확인하고 미리 신호하세요.
+6. 앞차만 보지 말고 멀리 보세요. 제동이 줄고 더 일찍 하게 됩니다.
+7. 앞에 빨간불이 보이면 일찍 가속 페달에서 발을 떼세요. 연료와 브레이크를 아낍니다.
+8. 한 달에 한 번, 타이어가 식었을 때 공기압을 점검하세요.
+9. 피곤하면 멈추고 쉬세요. 짧은 낮잠과 커피가 무리하게 계속 운전하는 것보다 안전합니다.
+10. 학교, 시장, 버스 정류장 근처에서는 속도를 줄이세요. 사람이 갑자기 나올 수 있습니다.
+11. 미끄러지면 가고 싶은 방향을 보고 핸들을 돌리며, 브레이크를 세게 밟지 마세요.
+12. 해 질 녘에는 전조등을 켜세요. 보이는 것만큼 보이게 하는 것도 중요합니다.
+13. 운전 중에는 절대 휴대폰을 사용하지 마세요. 필요하면 먼저 안전한 곳에 멈추세요.
+14. 두 손으로 핸들을 잡으세요. 위치는 대략 '9시 15분'입니다.
+15. 언덕에서 출발할 때는 주차 브레이크를 사용해 차가 뒤로 밀리지 않게 하세요.
+16. 적당한 회전수에서 일찍 기어를 올리세요. 부드러운 운전이 연료를 덜 씁니다.
+17. 트렁크와 루프 랙의 불필요한 짐을 내리세요. 연료 소비가 늘어납니다.
+18. 장거리 운전 전에는 오일, 냉각수, 타이어, 등화를 점검하세요.
+19. 자전거와 오토바이를 추월할 때는 충분한 간격을 두세요.
+20. 출발 전에 경로를 정해 두면 가는 길에 휴대폰을 볼 필요가 없습니다.
