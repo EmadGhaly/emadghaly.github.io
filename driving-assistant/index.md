@@ -8,6 +8,7 @@ A hands-free voice coach for every car and every driver: **manual or automatic**
 
 - [Driving tips](tips.md)
 - [Privacy policy (8 languages)](privacy-policy.md)
+- [Terms of use (8 languages)](terms-of-use.md)
 - Contact: mobile.development.eny@gmail.com
 
 ## How it works
@@ -34,6 +35,7 @@ A hands-free voice coach for every car and every driver: **manual or automatic**
 
 - [نصائح القيادة](tips.md#العربية)
 - [سياسة الخصوصية](privacy-policy.md#العربية)
+- [شروط الاستخدام](terms-of-use.md#العربية)
 - للتواصل: mobile.development.eny@gmail.com
 
 ### طريقة الاستخدام
