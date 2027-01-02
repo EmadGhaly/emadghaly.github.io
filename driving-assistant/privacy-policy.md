@@ -1,6 +1,6 @@
 # Privacy Policy — Driving Assistant
 
-**Last updated:** 2027-01-01
+**Last updated:** 2027-01-02
 
 **Languages:** [English](#english) · [العربية](#العربية) · [Español](#español) · [Português](#português) · [Deutsch](#deutsch) · [Français](#français) · [日本語](#日本語) · [한국어](#한국어)
 
@@ -35,6 +35,14 @@ Where the law requires consent (such as the EEA and the UK), Google's consent me
 - No account; we do not collect your name, phone number or email.
 - We do not sell or share your data, except as described above (Overpass, MET Norway, the OpenStreetMap tile servers, Google AdMob and Android's geocoder).
 - No developer analytics or tracking tools.
+
+### Delete your data
+You can delete your data in Driving Assistant at any time. No account or request is needed:
+- **Trip history (with routes and mistakes):** open "Trip history" → "Clear history".
+- **Fill-ups and maintenance records:** open "My car" and delete the entry.
+- **Everything the app stored on your phone:** uninstall the app, or in Android settings open Apps → Driving Assistant → Storage → Clear data.
+
+Deletion is immediate and permanent. The developer has no copy of this data, so nothing is kept after you delete it. Data received by the outside services described above (Google AdMob, OpenStreetMap servers, MET Norway and Android's geocoder) is kept under their own policies. You can delete or reset your advertising ID in your phone's Google settings. For help or a question about deleting data, write to: mobile.development.eny@gmail.com
 
 ### Children
 The app is intended for adult drivers, not for children.
@@ -74,6 +82,14 @@ We may update this policy and will show the date above. Questions: mobile.develo
 - لا نبيع بياناتك ولا نشاركها، باستثناء ما ذُكر أعلاه (Overpass وMET Norway وخوادم خرائط OpenStreetMap وGoogle AdMob وخدمة تحديد العناوين في أندرويد).
 - لا نستخدم أدوات تحليلات أو تتبع خاصة بالمطوّر.
 
+### حذف بياناتك
+يمكنك حذف بياناتك في «مساعد القيادة» في أي وقت، دون حساب ودون تقديم طلب:
+- **سجل الرحلات (مع المسارات والأخطاء):** افتح «سجل الرحلات» ← «مسح السجل».
+- **سجلات التفويلات والصيانة:** افتح «سيارتي» واحذف السجل.
+- **كل ما حفظه التطبيق على هاتفك:** احذف التطبيق، أو من إعدادات أندرويد افتح التطبيقات ← مساعد القيادة ← التخزين ← مسح البيانات.
+
+الحذف فوري ونهائي. لا توجد لدى المطوّر نسخة من هذه البيانات، فلا يبقى منها شيء بعد حذفها. أما البيانات التي تستقبلها الخدمات الخارجية المذكورة أعلاه (Google AdMob وخوادم OpenStreetMap وMET Norway وخدمة تحديد العناوين في أندرويد) فتُحفظ وفق سياساتها. ويمكنك حذف معرّف الإعلانات أو إعادة ضبطه من إعدادات Google في هاتفك. للمساعدة أو الاستفسار عن حذف البيانات راسلنا: mobile.development.eny@gmail.com
+
 ### الأطفال
 التطبيق موجّه للسائقين البالغين وليس للأطفال.
 
@@ -111,6 +127,14 @@ Donde la ley exige consentimiento (como el EEE y el Reino Unido), se muestra el 
 - Sin cuenta; no recogemos tu nombre, teléfono ni correo.
 - No vendemos ni compartimos tus datos, salvo lo descrito arriba (Overpass, MET Norway, los servidores de mapas de OpenStreetMap, Google AdMob y el geocodificador de Android).
 - Sin herramientas de analítica o seguimiento del desarrollador.
+
+### Eliminar tus datos
+Puedes eliminar tus datos de la app en cualquier momento, sin cuenta ni solicitud:
+- **Historial de viajes (con rutas y errores):** abre «Historial de viajes» → «Borrar historial».
+- **Registros de repostajes y mantenimiento:** abre «Mi coche» y elimina la entrada.
+- **Todo lo que la app guardó en tu teléfono:** desinstala la app o, en los ajustes de Android, abre Aplicaciones → la app → Almacenamiento → Borrar datos.
+
+La eliminación es inmediata y definitiva. El desarrollador no tiene ninguna copia de estos datos, así que no se conserva nada después de eliminarlos. Los datos que reciben los servicios externos descritos arriba (Google AdMob, los servidores de OpenStreetMap, MET Norway y el geocodificador de Android) se conservan según sus propias políticas. Puedes eliminar o restablecer tu ID de publicidad en los ajustes de Google del teléfono. Si necesitas ayuda para eliminar datos, escribe a: mobile.development.eny@gmail.com
 
 ### Menores
 La app está destinada a conductores adultos, no a menores.
@@ -150,6 +174,14 @@ Onde a lei exige consentimento (como no EEE e no Reino Unido), a mensagem de con
 - Não vendemos nem compartilhamos seus dados, exceto como descrito acima (Overpass, MET Norway, servidores de mapas do OpenStreetMap, Google AdMob e o geocodificador do Android).
 - Sem ferramentas de análise ou rastreamento do desenvolvedor.
 
+### Excluir seus dados
+Você pode excluir seus dados do app a qualquer momento, sem conta nem solicitação:
+- **Histórico de viagens (com rotas e erros):** abra “Histórico de viagens” → “Limpar histórico”.
+- **Registros de abastecimento e manutenção:** abra “Meu carro” e exclua o registro.
+- **Tudo o que o app guardou no seu telefone:** desinstale o app ou, nas configurações do Android, abra Apps → o app → Armazenamento → Limpar dados.
+
+A exclusão é imediata e definitiva. O desenvolvedor não tem nenhuma cópia desses dados, portanto nada é mantido depois da exclusão. Os dados recebidos pelos serviços externos descritos acima (Google AdMob, servidores do OpenStreetMap, MET Norway e o geocodificador do Android) são mantidos de acordo com as políticas deles. Você pode excluir ou redefinir seu ID de publicidade nas configurações do Google do telefone. Para ajuda com a exclusão de dados, escreva para: mobile.development.eny@gmail.com
+
 ### Crianças
 O app é destinado a motoristas adultos, não a crianças.
 
@@ -187,6 +219,14 @@ Wo das Gesetz eine Einwilligung verlangt (z. B. im EWR und im Vereinigten König
 - Kein Konto; wir erheben weder Namen, Telefonnummer noch E-Mail.
 - Wir verkaufen oder teilen deine Daten nicht, außer wie oben beschrieben (Overpass, MET Norway, OpenStreetMap-Kartenserver, Google AdMob und Android-Geocoder).
 - Keine Analyse- oder Tracking-Werkzeuge des Entwicklers.
+
+### Deine Daten löschen
+Du kannst deine Daten in der App jederzeit löschen, ohne Konto und ohne Anfrage:
+- **Fahrtenverlauf (mit Strecken und Fehlern):** „Fahrtenverlauf“ öffnen → „Verlauf löschen“.
+- **Tank- und Wartungseinträge:** „Mein Auto“ öffnen und den Eintrag löschen.
+- **Alles, was die App auf deinem Handy gespeichert hat:** die App deinstallieren oder in den Android-Einstellungen Apps → die App → Speicher → Daten löschen wählen.
+
+Die Löschung erfolgt sofort und endgültig. Der Entwickler hat keine Kopie dieser Daten, nach dem Löschen bleibt also nichts erhalten. Daten, die die oben beschriebenen externen Dienste erhalten (Google AdMob, OpenStreetMap-Server, MET Norway und der Android-Geocoder), werden nach deren eigenen Richtlinien aufbewahrt. Deine Werbe-ID kannst du in den Google-Einstellungen deines Handys löschen oder zurücksetzen. Hilfe beim Löschen von Daten: mobile.development.eny@gmail.com
 
 ### Kinder
 Die App richtet sich an erwachsene Fahrer, nicht an Kinder.
@@ -226,6 +266,14 @@ Là où la loi exige un consentement (comme dans l'EEE et au Royaume-Uni), le me
 - Nous ne vendons ni ne partageons vos données, sauf comme décrit ci-dessus (Overpass, MET Norway, serveurs de cartes OpenStreetMap, Google AdMob et le géocodeur d'Android).
 - Aucun outil d'analyse ou de suivi du développeur.
 
+### Supprimer vos données
+Vous pouvez supprimer vos données de l'application à tout moment, sans compte ni demande :
+- **Historique des trajets (avec les itinéraires et les erreurs) :** ouvrez « Historique des trajets » → « Effacer l'historique ».
+- **Pleins et entretiens enregistrés :** ouvrez « Ma voiture » et supprimez l'entrée.
+- **Tout ce que l'application a enregistré sur votre téléphone :** désinstallez l'application ou, dans les paramètres Android, ouvrez Applications → l'application → Stockage → Effacer les données.
+
+La suppression est immédiate et définitive. Le développeur n'a aucune copie de ces données : rien n'est conservé après leur suppression. Les données reçues par les services externes décrits ci-dessus (Google AdMob, serveurs OpenStreetMap, MET Norway et géocodeur d'Android) sont conservées selon leurs propres politiques. Vous pouvez supprimer ou réinitialiser votre identifiant publicitaire dans les paramètres Google du téléphone. Pour toute aide sur la suppression des données : mobile.development.eny@gmail.com
+
 ### Enfants
 L'application s'adresse aux conducteurs adultes, pas aux enfants.
 
@@ -264,6 +312,14 @@ Nous pouvons mettre à jour cette politique et indiquerons la date ci-dessus. Qu
 - 上記（Overpass、MET Norway、OpenStreetMapの地図サーバー、Google AdMob、Androidのジオコーダー）以外にデータを販売・共有することはありません。
 - 開発者による分析ツールや追跡ツールは使いません。
 
+### データの削除
+アプリのデータはいつでも削除できます。アカウントや申請は不要です。
+- **走行履歴（経路とミスを含む）：**「走行履歴」を開き、「履歴を消去」を選びます。
+- **給油と整備の記録：**「マイカー」を開き、記録を削除します。
+- **アプリがスマートフォンに保存したすべてのデータ：**アプリをアンインストールするか、Androidの設定で「アプリ」→ 本アプリ →「ストレージ」→「データを消去」を選びます。
+
+削除はすぐに行われ、元に戻せません。開発者はこれらのデータのコピーを持っていないため、削除後に残るものはありません。上記の外部サービス（Google AdMob、OpenStreetMapのサーバー、MET Norway、Androidのジオコーダー）が受け取ったデータは、各サービスのポリシーに従って保管されます。広告IDは、スマートフォンのGoogle設定で削除またはリセットできます。データの削除に関するお問い合わせ：mobile.development.eny@gmail.com
+
 ### 子ども
 このアプリは成人のドライバー向けであり、子ども向けではありません。
 
@@ -301,6 +357,14 @@ Nous pouvons mettre à jour cette politique et indiquerons la date ci-dessus. Qu
 - 계정이 필요 없습니다. 이름, 전화번호, 이메일을 수집하지 않습니다.
 - 위에 설명한 경우(Overpass, MET Norway, OpenStreetMap 지도 서버, Google AdMob, Android 지오코더)를 제외하고 데이터를 판매하거나 공유하지 않습니다.
 - 개발자의 분석·추적 도구를 사용하지 않습니다.
+
+### 데이터 삭제
+앱의 데이터는 언제든지 삭제할 수 있으며, 계정이나 별도 요청이 필요하지 않습니다.
+- **주행 기록(경로와 실수 포함):** "주행 기록"을 열고 "기록 지우기"를 선택하세요.
+- **주유 및 정비 기록:** "내 차"를 열고 해당 기록을 삭제하세요.
+- **앱이 휴대전화에 저장한 모든 데이터:** 앱을 제거하거나, Android 설정에서 앱 → 이 앱 → 저장공간 → 데이터 삭제를 선택하세요.
+
+삭제는 즉시 이루어지며 되돌릴 수 없습니다. 개발자는 이 데이터의 사본을 가지고 있지 않으므로 삭제 후 남는 것이 없습니다. 위에서 설명한 외부 서비스(Google AdMob, OpenStreetMap 서버, MET Norway, Android 지오코더)가 받은 데이터는 각 서비스의 정책에 따라 보관됩니다. 광고 ID는 휴대전화의 Google 설정에서 삭제하거나 재설정할 수 있습니다. 데이터 삭제 관련 문의: mobile.development.eny@gmail.com
 
 ### 어린이
 이 앱은 성인 운전자를 위한 것이며 어린이용이 아닙니다.
